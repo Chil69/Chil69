@@ -9,7 +9,7 @@ Stack principal: React, Node.js, Django y Spring Boot.
 </p>
 
 - 🌍 &nbsp; I'm based in **Lima, Peru** 🇵🇪
-- ✉️ &nbsp; Contact me at **fabro04@gmail.com**
+- ✉️ &nbsp; Contact me at **cfabro04@gmail.com**
 - 🧠 &nbsp; Currently learning **TypeScript, Next.js, and AI/ML with Python**
 - 👥 &nbsp; Open to collaborating on **web development internships and full-stack projects**
 - 💬 &nbsp; Trilingual: **Spanish (native), English (PUCP Advanced 3), basic German**
